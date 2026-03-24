@@ -1,0 +1,121 @@
+body {
+  background: #f0f1f5;
+  font-family: 'Nunito', sans-serif;
+}
+
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+button {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity 0.15s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.btn-primary {
+  background: #5548c8;
+  color: #fff;
+}
+
+.btn-secondary {
+  background: #e3e6ec;
+  color: #3d4a5c;
+}
+
+.btn-danger {
+  background: #e03838;
+  color: #fff;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #cdd2da;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  background: #fff;
+  color: #252d3a;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #5548c8;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.note-card {
+  background: #fff;
+  border: 1px solid #e3e6ec;
+  padding: 18px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: box-shadow 0.15s, border-color 0.15s;
+}
+
+.note-card:hover {
+  border-color: #5548c8;
+  box-shadow: 0 2px 12px rgba(85, 72, 200, 0.1);
+}
+
+.note-card h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #252d3a;
+  margin-bottom: 6px;
+}
+
+.note-card p {
+  font-size: 13px;
+  color: #64717f;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.badge-high {
+  background: #fde9e9;
+  color: #bc1e1e;
+}
+
+.badge-medium {
+  background: #fefad0;
+  color: #8c5e08;
+}
+
+.badge-low {
+  background: #dff7e8;
+  color: #177a3a;
+}
